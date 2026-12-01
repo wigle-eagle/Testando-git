@@ -1,5 +1,107 @@
+@import url('https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Sarala:wght@400;700&display=swap');
+
+
+
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
+    color: rgb(92, 233, 155);
+    font-family: 'Poppins';
+}
+body {
+    background-color: rgb(5, 19, 53);
+}
+h1{
+    margin-top: 20px;
+
+}
+.login {
+    display: flex;
+    justify-content: space-around;
+    margin-top: 50px;
+    
+}
+.login  h1{
+    font-size: 20px;
+    letter-spacing: 2px;
+    cursor: default;
+}
+.login img {
+    width: 200px;
+    margin-top: 15px;
+}
+.left-side {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+}
+
+.form {
+    display: flex;
+    flex-direction: column;
+    background-color: rgb(7, 3, 56);
+    justify-content: center;
+    padding: 30px;
+    border-radius: 25px;
+    width: 30%;
+    box-shadow: 0px 10px 40px rgb(44, 12, 73);
+    width: 40%;
+    
+}
+.form h2 {
+    letter-spacing: 2px;
+    align-items: center;
+    margin: 0 auto;
+    cursor: default;
+}
+.form label {
+    color: #ffff;
+}
+
+.form input {
+    border-radius: 5px;
+    border: none;
+    outline: none;
+    padding: 7px;
+    margin-top: 5px;
+    background-color: #ffffff;
+}
+.form button {
+    background-color: rgb(103, 226, 92);
+    color: black;
+    cursor: pointer;
+    letter-spacing: 3px;
+    font-weight: 650;
+    padding: 7px;
+    border: none;
+    border-radius: 5px;
+    font-size: 15px;
+    box-shadow: 0 0 15px #2dd61e;
+    transition: .4s;
+    
+}
+.form button:hover {
+    background-color: rgb(64, 138, 57);
+    box-shadow: none;
+    
+}
+
+@media only screen and (max-width: 600px){
+    .login{
+        flex-direction: column;
+        display: flex;
+        align-items: center;
+    }
+    h1 {
+        display: none;
+    }
+    .login h1 {
+        display: none;
+    }
+    .form {
+        margin-top: 30px;
+        width: 90%;
+    }
+
 }
