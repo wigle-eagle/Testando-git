@@ -15,6 +15,7 @@ body{
     justify-content: space-around;
     margin-top: 20px;
     align-items: center;
+
     
 }
 .logo{
@@ -75,6 +76,13 @@ body{
     color: black;
 
 }
+.mhamburguer  {
+    color: #ffffff;
+    font-size: 30px;
+    display: none;
+    
+
+}
 
 .home {
     display: flex;
@@ -129,6 +137,35 @@ body{
     color: rgb(31, 209, 209);
     box-shadow: 0 0 12px  rgb(31, 209, 209);
     
+
+
+}
+@media only screen and (max-width: 940px){
+    .home {
+        
+        flex-direction: column;
+    }
+.nav-bar ul {
+        display: none;
+    }
+
+.menu {
+    justify-content: space-between;
+    padding: 0 40px;
+}
+.mhamburguer{
+    display: block;
+    color: rgb(31, 209, 209);
+    cursor: pointer;
+}
+.content{
+    max-width: 390px;
+
+    
+    
+    
+}
+
 
 
 }
