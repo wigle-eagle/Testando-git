@@ -1,5 +1,136 @@
+@import url('https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Sarala:wght@400;700&display=swap');
+
+
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
+    font-family: 'Poppins';
 }
+body{
+    background-color: BLACK;
+}
+.menu {
+    display: flex;
+    justify-content: space-around;
+    margin-top: 20px;
+    align-items: center;
+    
+}
+.logo{
+    font-weight: 650;
+    font-size: 25px;
+    cursor: pointer;
+    color: rgb(31, 209, 209);
+    
+    
+    
+}
+.nav-bar{
+    
+}
+.nav-bar ul {
+    display: flex;
+    list-style: none;
+    gap: 1.6rem;
+    
+}
+.nav-bar li{
+    font-size: 17px;
+    font-weight: 300;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    color: #fff;
+    
+}
+.nav-bar-options{
+    transition: .4s;
+}
+
+.nav-bar-options:hover{
+    text-decoration: underline;
+    color: rgb(31, 209, 209);
+
+}
+
+.nav-bar li a{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid rgb(31, 209, 209);
+    border-radius: 50%;
+    text-decoration: none;
+    height: 2rem;
+    width: 2rem;
+    color: #fff;
+    box-shadow: 0 0 7px rgb(31, 209, 209);
+    background-color: black;
+    font-weight: 600;
+    transition: .4s;
+    
+}
+.nav-bar li a:hover{
+    background-color: rgb(31, 209, 209) ;
+    color: black;
+
+}
+
+.home {
+    display: flex;
+    margin-top: 8rem;
+    gap: 8rem;
+    align-items: center;
+    justify-content: center;
+}
+.me img {
+    border-radius: 50%;
+    height: 300px;
+}
+
+.content{
+    max-width: 500px;
+    text-align: justify;
+    color: #fff;
+    
+    
+    
+}
+.content h1 span{
+     color: rgb(31, 209, 209);
+
+}
+.content h2 span{
+    color: rgb(31, 209, 209);
+
+}
+.content p {
+    color: #fff;
+    font-size: 13px;
+    margin-top: 1.2rem;
+}
+.content button {
+    margin-top: 1.6rem;
+    padding: 10px;
+    border-radius: 20px;
+    border: none;
+    width: 140px;
+    cursor: pointer;
+    color: black;
+    background-color: white;
+    letter-spacing: 1px;
+    font-weight: 700;
+    transition: .5s;
+
+}
+.content button:hover{
+    box-shadow: none;
+    background-color: black;
+    color: rgb(31, 209, 209);
+    box-shadow: 0 0 12px  rgb(31, 209, 209);
+    
+
+
+}
+
+
